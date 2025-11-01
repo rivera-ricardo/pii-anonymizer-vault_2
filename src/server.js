@@ -10,7 +10,7 @@ app.use(express.json());
 // Rutas
 app.use(routes);
 
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3002;
 app.listen(PORT, () => {
   console.log(`PII Anonymizer escuchando en http://localhost:${PORT}`);
 });
